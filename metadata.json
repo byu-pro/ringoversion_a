@@ -1,0 +1,7 @@
+{
+  "name": "Ringo Premium Call Interface",
+  "description": "A high-end, minimalist AI business call interface for iPhone 14 Pro. Features surgical usage of color, refined typography, and progressive disclosure for complex call management.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
